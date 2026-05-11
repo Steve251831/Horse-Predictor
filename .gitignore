@@ -1,0 +1,94 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+horse-racing-predictions.code-workspace
+.github/workflows/keep-alive_bkup.yml
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Data files (can be large)
+data/raw/*
+!data/raw/racecards_*
+#data/processed/*
+# (tracked via Git LFS)
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model files (can be large)
+models/*.pkl
+models/*.h5
+models/*.pt
+models/*.pth
+!models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+tests/
+*/old/*
+
+# Build-artifact parquet files (not needed by the Streamlit app at runtime)
+# Parquets committed to git (tracked as regular git objects, NOT LFS):
+#   data/processed/all_gb_races.parquet         (~43MB, base race history)
+#   data/processed/all_gb_races_cleaned.parquet (~48MB, cleaned race history)
+#   data/processed/race_scores.parquet
+#   data/processed/race_scores_with_betting_tiers.parquet
+data/processed/all_gb_races_cleaned.backup.parquet
+data/processed/race_scores.backup.parquet
+data/processed/race_scores_connections_v2.parquet
+data/processed/race_scores_enhanced_form.parquet
+data/processed/race_scores_going_pref.parquet
+data/processed/race_scores_or_context.parquet
+data/processed/race_scores_pedigree.parquet
+data/processed/race_scores_with_all_features.parquet
+data/processed/race_scores_with_all_features_no_leakage.parquet
+data/processed/race_scores_with_features.parquet
+data/processed/race_scores_with_pedigree.parquet
+data/processed/race_scores_with_pedigree_no_leakage.parquet
+data/processed/backups/
